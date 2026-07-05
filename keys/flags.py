@@ -1,0 +1,5 @@
+UNKNOWN = "未知标志"
+CREATING_VALUE = "创建值"
+CREATING_FUNC = "创建函数"
+GET_VALUE_NAME = "获取值名"
+STARTING_CREATE_VALUE = "开始创建值"
